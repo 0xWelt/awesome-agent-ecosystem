@@ -1,6 +1,7 @@
 ---
 name: "Grip (gripui)"
 link: "https://gripui.com/"
+image: "https://opengraph.githubassets.com/ee20885552932850b9ed2f72d247212c8b3493ae3c620b4704bdc4b400d661a6/DO-SAY-GO/gripui"
 tags: [cli, mcp, skill]
 ---
 

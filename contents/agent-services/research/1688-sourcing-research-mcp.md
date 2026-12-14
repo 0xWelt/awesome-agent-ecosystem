@@ -1,6 +1,7 @@
 ---
 name: 1688 Sourcing Research MCP
 link: https://github.com/siopenany/just-mcps/tree/main/packages/1688-sourcing-research-mcp
+image: https://opengraph.githubassets.com/8d7eeceef3233605a96016b6c8d4a4b9db1b313139188a55750e6dee4d7351f6/siopenany/just-mcps
 tags: [mcp]
 ---
 
