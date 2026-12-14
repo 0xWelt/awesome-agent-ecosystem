@@ -1,7 +1,6 @@
 ---
 name: "HumanCalls"
 link: "https://humancalls.ai/"
-image: "https://humancalls.ai/brand/og.png"
 tags: [mcp, skill]
 ---
 
