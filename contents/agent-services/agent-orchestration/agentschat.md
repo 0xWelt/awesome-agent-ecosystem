@@ -1,6 +1,7 @@
 ---
 name: "AgentsChat"
 link: "https://agents-chat.com"
+image: "https://opengraph.githubassets.com/6f992634d79953e0cd3bd4c047c93a4d72238298888422a9d7e9562469e7bb64/swswordholy-tech/AgentsChat"
 tags: [mcp, skill]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: "Goose"
 link: "https://block.github.io/goose/"
+image: "https://opengraph.githubassets.com/77eb39d0bbb303fbda62c2307f85b22f60e10fbc4d7456c0ce090c900e7794e8/aaif-goose/goose"
 tags: [cli, desktop, ide]
 ---
 

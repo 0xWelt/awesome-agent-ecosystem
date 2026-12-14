@@ -1,6 +1,7 @@
 ---
 name: "SkillHubs"
 link: "https://skillhubs.cc"
+image: "https://opengraph.githubassets.com/1784229daf6ec6d07c3b52c8bd7f6d1ed3fd5de8fa336144d4b31bd6f37c9832/io-oi-ai/Skillhub"
 tags: [skill]
 ---
 

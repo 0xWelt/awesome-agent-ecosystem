@@ -1,6 +1,7 @@
 ---
 name: "AIDriveLab AI News MCP"
 link: "https://github.com/aidrivelab/ai-news-mcp"
+image: "https://opengraph.githubassets.com/0abb66644633cf29a998a75146cfadf86cd204fcc550cce1119fb37130be1af4/aidrivelab/ai-news-mcp"
 tags: [mcp]
 ---
 
