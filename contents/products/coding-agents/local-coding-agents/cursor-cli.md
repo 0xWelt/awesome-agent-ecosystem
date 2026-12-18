@@ -1,8 +1,8 @@
 ---
-name: "Cursor CLI"
-link: "https://docs.cursor.com/en/cli/overview"
-image: "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+name: "Grok Build CLI"
+link: "https://cursor.com/cli"
+image: "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/features/cli-og-image-2.png"
 tags: [cli]
 ---
 
-Cursor CLI lets you interact with AI agents directly from your terminal to write, review, and modify code. Whether you prefer an interactive terminal interface or non-interactive automation for scripts and CI pipelines, the CLI provides powerful coding assistance right where you work. Features include interactive conversational sessions, non-interactive mode for automation, and session management to resume previous conversations with maintained context.
+Grok Build CLI, formerly the Cursor CLI, is the terminal interface of Grok Build, run as the `grok` command. It offers an interactive terminal UI, headless runs for scripts and CI, and the Agent Client Protocol for use in other apps, and it can use third-party models.
