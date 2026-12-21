@@ -1,6 +1,7 @@
 ---
 name: "CodeArts"
 link: "https://codearts.huaweicloud.com/"
+image: "https://res-static.hc-cdn.cn/cloudbu-site/intl/zh-cn/codearts/0930/ide.png"
 ---
 
 CodeArts (华为云码道) is Huawei Cloud's coding agent. The [product page](https://codearts.huaweicloud.com/) calls it the coding expert that understands a repository and carries work from a requirement through delivery. The [product introduction](https://support.huaweicloud.com/productdesc-codeartsagent/codeartsagent_pd_0001.html), updated 2026-09-29, lists the forms in one family.

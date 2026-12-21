@@ -1,6 +1,7 @@
 ---
 name: "Comate"
 link: "https://comate.baidu.com/docs/"
+image: "https://comate.baidu.com/docs/assets/image-8-czO4j-9r.png"
 ---
 
 Comate (文心快码, Baidu Comate) is Baidu's AI coding assistant. The [product introduction](https://comate.baidu.com/docs/) says you use it as a plugin in VS Code, JetBrains IDEs, and other editors, or as its own AI IDE.

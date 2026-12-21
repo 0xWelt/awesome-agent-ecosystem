@@ -1,6 +1,7 @@
 ---
 name: "Krea"
 link: "https://www.krea.ai/"
+image: "https://s.krea.ai/blog/redesign/enhancer.webp"
 tags: [skill, grok-bot]
 ---
 

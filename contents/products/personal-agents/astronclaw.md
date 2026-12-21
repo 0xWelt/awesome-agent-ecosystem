@@ -1,6 +1,7 @@
 ---
 name: AstronClaw
 link: https://www.xfyun.cn/doc/spark/AstronClaw/01-快速上手.html
+image: https://www.xfyun.cn/doc/astronclaw/0707/images/01.png
 tags: [desktop, web, local, cloud, computer-use, skills, routines, connectors]
 ---
 

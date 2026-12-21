@@ -1,6 +1,7 @@
 ---
 name: SkyClaw
 link: https://skywork.ai/home_agent/skyclaw
+image: https://skyworkcdn-wiki.skyworkcdn.com/019a3341-f3a6-7a7b-ac14-7cef94c22981/files/019e8d21-12ab-716e-a6fc-897e493fd49e/image.png
 tags: [web, cloud, computer-use, routines, connectors]
 ---
 

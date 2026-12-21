@@ -1,6 +1,7 @@
 ---
 name: "AWS Core"
 link: "https://aws.amazon.com/"
+image: "https://d2908q01vomqb2.cloudfront.net/b4c96d80854dd27e76d8cc9e21960eebda52e962/2023/03/24/V861084858_AWS-Console-Home-screen.png"
 tags: [skill, grok-bot, cli]
 ---
 

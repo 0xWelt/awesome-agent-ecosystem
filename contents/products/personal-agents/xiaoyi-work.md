@@ -1,6 +1,7 @@
 ---
 name: Xiaoyi Work
 link: https://xiaoyi.huawei.com/work
+image: https://search-static-drcn.dbankcdn.com/celia/v2/static/img/xy-work-poster.8c041ebf.webp
 tags: [desktop, mobile, remote, local, cloud, computer-use, skills]
 ---
 

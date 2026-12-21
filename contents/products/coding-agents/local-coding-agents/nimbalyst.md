@@ -1,6 +1,7 @@
 ---
 name: "Nimbalyst"
 link: "https://nimbalyst.com/"
+image: "https://nimbalyst.com/_astro/hero-multi-editor.D6UIZnbx.png"
 tags: [desktop, mobile]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: Super Agent
 link: https://super-agent.team/
+image: https://super-agent.team/imgs/blog/building-a-24-7-super-agent/image-4.webp
 tags: [desktop, web, remote, local, skills, routines]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: "k9s"
 link: "https://k9scli.io/"
+image: "https://k9scli.io/assets/screens/pods.png"
 tags: [cli]
 ---
 

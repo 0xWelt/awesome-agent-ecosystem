@@ -1,6 +1,7 @@
 ---
 name: "QuestionPunk"
 link: "https://www.questionpunk.com/"
+image: "https://www.questionpunk.com/landing/builder-screenshot.png"
 tags: [mcp]
 ---
 

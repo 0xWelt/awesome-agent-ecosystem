@@ -1,6 +1,7 @@
 ---
 name: "LogBrew"
 link: "https://logbrew.co/"
+image: "https://opengraph.githubassets.com/dc60eaa4b92f0f71d64a57ccaa999450c09a4757659285fc771f0b0504d997ca/LogBrewCo/mcp"
 tags: [mcp, skill, cli]
 ---
 

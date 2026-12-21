@@ -1,6 +1,7 @@
 ---
 name: "AWS Amplify"
 link: "https://aws.amazon.com/amplify/"
+image: "https://docs.amplify.aws/images/gen2/fullstack-branching/nextImageExportOptimizer/multirepo4-opt-1920.WEBP"
 tags: [skill, grok-bot, cli]
 ---
 

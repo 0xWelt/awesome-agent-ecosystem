@@ -1,6 +1,7 @@
 ---
 name: "Frontman"
 link: "https://frontman.sh"
+image: "https://frontman.sh/_astro/home-demo-poster.DBs9gUB3_27VhHS.webp"
 tags: [web]
 ---
 

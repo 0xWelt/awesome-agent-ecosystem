@@ -1,6 +1,7 @@
 ---
 name: Tholos
 link: https://github.com/mertkayacs/tholos
+image: https://tholos.mertkayacs.com/media/board-v2.webp?v=87bda721fd
 tags: [local, self-hosted, routines]
 ---
 

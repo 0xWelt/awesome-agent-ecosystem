@@ -1,6 +1,7 @@
 ---
 name: "SharePoint"
 link: "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration"
+image: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MjQwMTk1LTYxODI3OGkzNkVGQzk0RTdDMjRGRDFF"
 tags: [mcp, grok-bot]
 ---
 

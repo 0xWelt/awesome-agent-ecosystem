@@ -1,6 +1,7 @@
 ---
 name: Doubao Work
 link: https://www.doubao.com/work
+image: https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/desktop_online_web/static/image/work-hero-video-poster-20261112.7db7a0ee.png
 tags: [desktop, web, mobile, remote, local, computer-use, skills, routines]
 ---
 

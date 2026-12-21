@@ -1,6 +1,7 @@
 ---
 name: "Talos"
 link: "https://github.com/juw12/talos"
+image: "https://juw12.github.io/talos/app.png"
 tags: [cli, web]
 ---
 

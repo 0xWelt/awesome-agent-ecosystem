@@ -1,6 +1,7 @@
 ---
 name: "HumanCalls"
 link: "https://humancalls.ai/"
+image: "https://opengraph.githubassets.com/7848bceeb9d2e15e4412ef14fa74dd7f2fb767a484dd77eb56ad2f2c7c64042e/Hire-Overseas/humancalls-mcp"
 tags: [mcp, skill]
 ---
 

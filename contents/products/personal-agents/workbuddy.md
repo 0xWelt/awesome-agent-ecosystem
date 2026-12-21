@@ -1,6 +1,7 @@
 ---
 name: WorkBuddy
 link: https://www.workbuddy.ai/
+image: https://download.codebuddy.ai/web/docs/bd2a35e3186dc19b4d37e93bec05636d2132400f/docs/static/9691e1b0b01b11f18d3852540008be5a.Bvno1l35.png
 tags: [desktop, web, local, cloud, skills, routines, connectors]
 ---
 

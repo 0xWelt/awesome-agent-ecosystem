@@ -1,6 +1,7 @@
 ---
 name: "HyperFrames"
 link: "https://hyperframes.heygen.com/"
+image: "https://hyperframes.studio/features/product-film-20.jpg"
 tags: [skill, cli, chatgpt]
 ---
 
