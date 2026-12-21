@@ -1,6 +1,7 @@
 ---
 name: DuMate
 link: https://www.dumate.cn/
+image: https://bce.bdstatic.com/doc/bce-doc/Dumate/%E6%88%AA%E5%B1%8F2026-03-23%2012.30.04_8522f39.png
 tags: [desktop, local, skills, routines, connectors]
 ---
 

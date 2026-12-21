@@ -1,6 +1,7 @@
 ---
 name: Gemini agent
 link: https://cloud.google.com/gemini/agent
+image: https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png
 tags: [web, mobile, cloud, skills, routines, connectors]
 ---
 

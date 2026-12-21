@@ -1,6 +1,7 @@
 ---
 name: "Magic Hour"
 link: "https://magichour.ai/"
+image: "https://d28dkohlqf5vwj.cloudfront.net/landing/refresh/api/developer-hub-2x.webp"
 tags: [mcp, skill, cli]
 ---
 

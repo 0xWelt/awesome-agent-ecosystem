@@ -1,6 +1,7 @@
 ---
 name: "QuickBooks Online"
 link: "https://quickbooks.intuit.com/"
+image: "https://quickbooks.intuit.com/oidam/intuit/sbseg/en_au/blog/images/m-q/sbseg-QuickBooks-Online-Home-Screen.png"
 tags: [grok-bot]
 ---
 

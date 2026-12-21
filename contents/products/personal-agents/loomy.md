@@ -1,6 +1,7 @@
 ---
 name: Loomy
 link: https://loomy.xunfei.cn/
+image: https://loomy.xunfei.cn/docs/images/interface/task-overview.webp
 tags: [desktop, web, mobile, local, cloud, skills, connectors]
 ---
 

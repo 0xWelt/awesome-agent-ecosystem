@@ -1,6 +1,7 @@
 ---
 name: "npmscan"
 link: "https://npmscan.com"
+image: "https://opengraph.githubassets.com/170bf6881db412b415ac6840306b96e382d0fbe8a0d084d5d8dbeaa6fed15ddf/salemalem/npmscan-mcp-plugin"
 tags: [mcp]
 ---
 

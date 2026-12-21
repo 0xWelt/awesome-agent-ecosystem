@@ -1,6 +1,7 @@
 ---
 name: "WPS"
 link: "https://www.wps.cn/"
+image: "https://res1.wpsacdm.cache.wpscdn.cn/images/f5cdc8b38c10c7d2252a44cdbe6342a6.png"
 tags: [mcp, cli]
 ---
 

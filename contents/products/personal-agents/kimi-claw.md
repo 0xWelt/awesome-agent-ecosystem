@@ -1,6 +1,7 @@
 ---
 name: Kimi Claw
 link: https://www.kimi.com/bot
+image: https://statics.kimi.ai/kimi-helpcenter-doc/zh-CN/kimi-claw/images/kimiclaw-group-chat/group-chat-03.6f53484ba132.png
 tags: [web, cloud, computer-use, skills, routines, connectors]
 ---
 

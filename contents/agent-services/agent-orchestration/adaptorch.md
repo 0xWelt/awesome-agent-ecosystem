@@ -1,6 +1,7 @@
 ---
 name: "AdaptOrch"
 link: "https://adaptorch.com"
+image: "https://opengraph.githubassets.com/2edf96ca24a761f40c193540e20439bb41f29aec6bb473070203dd09019efd52/dmae97/Adaptorch-MCP"
 tags: [mcp, cli]
 ---
 

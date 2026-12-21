@@ -1,6 +1,7 @@
 ---
 name: "Orca"
 link: "https://orca.dev/"
+image: "https://media.orca.dev/docs/posters/orca-split-screen.jpg"
 tags: [desktop, mobile]
 ---
 

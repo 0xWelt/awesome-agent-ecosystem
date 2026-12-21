@@ -1,6 +1,7 @@
 ---
 name: Vidmoat
 link: https://www.vidmoat.com
+image: https://www.vidmoat.com/landing/preview/editor-agent.webp
 tags:
   - mcp
 ---

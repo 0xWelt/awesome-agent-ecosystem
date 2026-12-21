@@ -1,6 +1,7 @@
 ---
 name: "ClickHouse Loom"
 link: "https://loom.clickhouse.com/"
+image: "https://loom.clickhouse.com/docs/_astro/memories.Bq5vg42E_1TVPX3.webp"
 tags: [mcp]
 ---
 

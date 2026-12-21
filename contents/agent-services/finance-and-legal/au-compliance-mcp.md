@@ -1,6 +1,7 @@
 ---
 name: "AU Compliance MCP"
 link: "https://theaiconsultancy.com.au/mcp-server/"
+image: "https://opengraph.githubassets.com/97624e4f3cc55e056f8d3e27fc8e2b5716b17ca863dfd52c77e99ca7e8e48372/jeremy665/au-compliance-mcp"
 tags: [mcp, skill]
 ---
 

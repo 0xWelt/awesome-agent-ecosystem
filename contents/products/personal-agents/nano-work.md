@@ -1,6 +1,7 @@
 ---
 name: Nano Work
 link: https://work.n.cn/
+image: https://qcdn.zhaomi.cn/assistant/assets/hero-product-desktop-OFGYFBeT.png
 tags: [web, mobile, local, cloud, skills, routines]
 ---
 

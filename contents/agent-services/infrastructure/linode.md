@@ -1,6 +1,7 @@
 ---
 name: "Linode"
 link: "https://www.linode.com/"
+image: "https://techdocs.akamai.com/linode/compute/img/linodes-storage-v2.png"
 tags: [cli]
 ---
 

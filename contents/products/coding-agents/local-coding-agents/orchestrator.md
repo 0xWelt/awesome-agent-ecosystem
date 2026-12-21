@@ -1,6 +1,7 @@
 ---
 name: "Orchestrator"
 link: "https://orchestrator.inc/"
+image: "https://docs.orchestrator.inc/docs/images/app-board.jpg"
 tags: [desktop, mobile]
 ---
 

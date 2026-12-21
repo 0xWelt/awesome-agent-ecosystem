@@ -1,6 +1,7 @@
 ---
 name: "Vibe Kanban"
 link: "https://www.vibekanban.com/"
+image: "https://vibekanban.com/images/cta-product-desktop.webp"
 tags: [web]
 ---
 

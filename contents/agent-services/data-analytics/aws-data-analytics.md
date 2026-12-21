@@ -1,6 +1,7 @@
 ---
 name: "AWS Data Analytics"
 link: "https://aws.amazon.com/big-data/datalakes-and-analytics/"
+image: "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2021/10/18/BDB1608-newimage11.png"
 tags: [skill, grok-bot]
 ---
 

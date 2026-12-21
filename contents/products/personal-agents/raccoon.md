@@ -1,6 +1,7 @@
 ---
 name: SenseTime Raccoon
 link: https://www.sensetime.com/cn/products/raccoon
+image: https://oss.sensetime.com/strapi/uploads/raccoon_work_desktop_zh_cn_20261208_653ca4f026.jpg
 tags: [desktop, web, mobile, local, cloud, self-hosted, computer-use, connectors]
 ---
 

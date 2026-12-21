@@ -1,6 +1,7 @@
 ---
 name: DuClaw
 link: https://cloud.baidu.com/doc/DuClaw/s/Rmmst7301
+image: https://bce.bdstatic.com/doc/bce-doc/DuClaw/image_0999b6a.png
 tags: [web, cloud, computer-use, skills, routines, connectors]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: "AWS Databases"
 link: "https://aws.amazon.com/products/databases/"
+image: "https://docs.aws.amazon.com/images/AmazonRDS/latest/AuroraUserGuide/images/query-editor.png"
 tags: [skill, grok-bot]
 ---
 
