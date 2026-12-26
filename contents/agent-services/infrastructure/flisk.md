@@ -1,7 +1,7 @@
 ---
 name: "Flisk"
 link: "https://github.com/flisk-sh/flisk-cli"
-image: "https://repository-images.githubusercontent.com/1377087398/08efbba4-03f7-4a4b-aa26-227f122d7dcf"
+image: "https://flisk.sh/assets/images/flisk-social-card.png?v=2"
 tags: [cli]
 ---
 
