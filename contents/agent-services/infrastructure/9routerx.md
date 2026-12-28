@@ -1,6 +1,7 @@
 ---
 name: "9RouterX"
 link: "https://9routerx.yanstd.dev/"
+image: "https://9routerx.yanstd.dev/docs/screenshots/providers.png"
 tags: [mcp]
 ---
 

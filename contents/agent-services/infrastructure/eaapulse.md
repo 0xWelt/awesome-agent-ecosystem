@@ -1,6 +1,7 @@
 ---
 name: "EAAPulse"
 link: "https://github.com/karimdjermoun-svg/eaapulse-mcp"
+image: "https://opengraph.githubassets.com/345dba236e48ce261adb787e6827905af9f3a05c23ccd3a54640316a05edc745/karimdjermoun-svg/eaapulse-mcp"
 tags: [mcp, cli]
 ---
 

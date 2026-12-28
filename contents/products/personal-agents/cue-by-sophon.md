@@ -1,6 +1,7 @@
 ---
 name: Cue by Sophon
 link: https://heycue.io
+image: "https://heycue.io/assets/cue-hero-poster-result.jpg"
 tags: [desktop, local]
 ---
 

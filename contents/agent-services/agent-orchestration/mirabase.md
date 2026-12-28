@@ -1,6 +1,7 @@
 ---
 name: "Mirabase"
 link: "https://mirabase.io/"
+image: "https://raw.githubusercontent.com/mirabase/mirabase/main/docs/assets/films/console-graph.png"
 tags: [mcp, skill, cli]
 ---
 

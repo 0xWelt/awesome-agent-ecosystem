@@ -1,6 +1,7 @@
 ---
 name: "Offhand"
 link: "https://offhandapp.com/"
+image: "https://offhandapp.com/blog-figures/updates-2026-12-19/1-routines-desktop.webp"
 tags: [mcp, chatgpt]
 ---
 

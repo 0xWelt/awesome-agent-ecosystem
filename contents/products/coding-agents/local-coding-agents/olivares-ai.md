@@ -1,6 +1,7 @@
 ---
 name: "Olivares AI"
 link: "https://olivares.ai"
+image: "https://raw.githubusercontent.com/olivaresai/olivares/e34dd551d02f14fb3165dfc2d3b066a613f4bf8d/docs-site/public/overview/03-session-dark.webp"
 tags: [web]
 ---
 

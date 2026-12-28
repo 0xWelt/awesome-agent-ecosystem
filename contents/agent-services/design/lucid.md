@@ -1,6 +1,7 @@
 ---
 name: "Lucid"
 link: "https://lucid.co/"
+image: "https://help.lucid.co/hc/article_attachments/15487208785428"
 tags: [skill, grok-bot]
 ---
 
