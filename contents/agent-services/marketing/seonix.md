@@ -1,6 +1,7 @@
 ---
 name: "Seonix"
 link: "https://seonix.ai/mcp"
+image: "https://seonix.ai/images/seo/seonix-site-health-audit-en.jpg"
 tags: [mcp, skill]
 ---
 

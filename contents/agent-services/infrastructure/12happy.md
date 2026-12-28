@@ -1,6 +1,7 @@
 ---
 name: "12happy"
 link: "https://www.12hpy.com/"
+image: "https://www.12hpy.com/home/console-monitors.jpg"
 tags: [mcp, cli]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: "ImagineArt"
 link: "https://imagine.art"
+image: "https://mintcdn.com/imagineart/jdPX3K6K9KcJLqOH/images/image-tools/upscale-step-02.png"
 tags: [mcp]
 ---
 

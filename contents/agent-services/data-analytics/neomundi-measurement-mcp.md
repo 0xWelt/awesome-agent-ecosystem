@@ -1,6 +1,7 @@
 ---
 name: "NeoMundi Measurement MCP"
 link: "https://github.com/neomundi-io/neomundi-measurement-mcp"
+image: "https://opengraph.githubassets.com/83609550ce66d6e1ae60fe2d18cb6dbc96bef72170aa26e1059076b3ff9ac15a/neomundi-io/neomundi-measurement-mcp"
 tags: [mcp]
 ---
 
