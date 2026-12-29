@@ -1,7 +1,6 @@
 ---
 name: "Nuttle"
 link: "https://nuttle.dev/en/"
-image: "https://raw.githubusercontent.com/shiyue1250/nuttle/main/preview.png"
 tags: [mcp]
 ---
 
