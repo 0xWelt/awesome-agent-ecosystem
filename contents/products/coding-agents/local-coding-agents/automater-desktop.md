@@ -1,7 +1,7 @@
 ---
 name: "Automater Desktop"
 link: "https://automater.ai/desktop/"
-image: "https://automater.ai/og-banner-2026-12.png"
+image: "https://automater.ai/media/kit/automater-desktop-cover-1200x630.png"
 tags: [desktop]
 ---
 
